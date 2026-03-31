@@ -1,0 +1,113 @@
+{
+    "version": "1.0",
+    "sections": {
+      "common": {
+        "title": "Personal & Company Information",
+        "order": 1,
+        "questions": [
+          { "id": "name",              "label": "Full Name",           "type": "text",     "required": true },
+          { "id": "email",             "label": "Email Address",       "type": "email",    "required": true },
+          { "id": "phone",             "label": "Phone Number",        "type": "text",     "required": true },
+          { "id": "emergency_contact", "label": "Emergency Contact",   "type": "text",     "required": true },
+          { "id": "blood_group",       "label": "Blood Group",         "type": "select",   "required": true,
+            "options": ["A+","A-","B+","B-","AB+","AB-","O+","O-"] },
+          { "id": "date_of_joining",   "label": "Date of Joining",     "type": "date",     "required": true },
+          { "id": "team",              "label": "Team",                "type": "select",   "required": true,
+            "options": ["M&C Operations Control","HMI/SCADA","Enterprise SCADA","Solution Support","Resident Engineer"] },
+          { "id": "manager_name",      "label": "Manager Name",        "type": "text",     "required": true },
+          { "id": "country",           "label": "Country",             "type": "text",     "required": true },
+          { "id": "department",        "label": "Department",          "type": "text",     "required": true },
+          { "id": "profile_type",      "label": "Profile Type",        "type": "select",   "required": true,
+            "options": ["Fresher / New Joiner", "Experienced Engineer"],
+            "conditional_trigger": true },
+          { "id": "applications",      "label": "Applications Known",  "type": "textarea", "required": false }
+        ]
+      },
+      "fresher": {
+        "title": "Academic & New Joiner Profile",
+        "order": 2,
+        "condition": { "field": "profile_type", "value": "Fresher / New Joiner" },
+        "questions": [
+          { "id": "college",             "label": "College / University",        "type": "text",     "required": true },
+          { "id": "graduation_year",     "label": "Year of Graduation",          "type": "number",   "required": true },
+          { "id": "degree",              "label": "Degree",                      "type": "text",     "required": true },
+          { "id": "specialization",      "label": "Specialization / Branch",     "type": "text",     "required": true },
+          { "id": "aggregate_score",     "label": "Aggregate Score (%)",         "type": "number",   "required": true },
+          { "id": "final_year_project",  "label": "Final Year Project Title",    "type": "text",     "required": false },
+          { "id": "project_description", "label": "Project Description",         "type": "textarea", "required": false },
+          { "id": "internships",         "label": "Internships (if any)",        "type": "textarea", "required": false },
+          { "id": "certifications",      "label": "Certifications",              "type": "textarea", "required": false },
+          { "id": "training_attended",   "label": "Training Programs Attended",  "type": "textarea", "required": false },
+          { "id": "extracurricular",     "label": "Extra-Curricular Activities", "type": "textarea", "required": false },
+          { "id": "career_goal",         "label": "Career Goal (short term)",    "type": "textarea", "required": false }
+        ]
+      },
+      "experienced": {
+        "title": "Work Experience Profile",
+        "order": 2,
+        "condition": { "field": "profile_type", "value": "Experienced Engineer" },
+        "questions": [
+          { "id": "years_experience",   "label": "Total Years of Experience",   "type": "number",   "required": true },
+          { "id": "last_company",       "label": "Last Company Name",           "type": "text",     "required": true },
+          { "id": "last_role",          "label": "Last Job Role / Designation", "type": "text",     "required": true },
+          { "id": "last_ctc",           "label": "Last CTC (LPA)",              "type": "number",   "required": false },
+          { "id": "notice_period",      "label": "Notice Period (days)",        "type": "number",   "required": true },
+          { "id": "reason_for_leaving", "label": "Reason for Leaving",          "type": "textarea", "required": false },
+          { "id": "total_companies",    "label": "Number of Companies Worked",  "type": "number",   "required": true },
+          { "id": "domains_worked",     "label": "Domains / Industries Worked", "type": "textarea", "required": true },
+          { "id": "key_achievements",   "label": "Key Achievements",            "type": "textarea", "required": false },
+          { "id": "project_handled",    "label": "Major Projects Handled",      "type": "textarea", "required": true },
+          { "id": "team_size_managed",  "label": "Team Size Managed",           "type": "number",   "required": false },
+          { "id": "client_exposure",    "label": "Client / Customer Exposure",  "type": "textarea", "required": false },
+          { "id": "college",            "label": "College / University",        "type": "text",     "required": true },
+          { "id": "degree",             "label": "Degree",                      "type": "text",     "required": true }
+        ]
+      },
+      "technical_skills": {
+        "title": "Technical Skills Assessment",
+        "order": 3,
+        "note": "Rate each skill: 0=No knowledge, 1=Basic, 2=Intermediate, 3=Advanced, 4=Expert",
+        "questions": [
+          { "id": "skill_opc",           "label": "OPC (OLE for Process Control)",                         "type": "rating", "max": 4 },
+          { "id": "skill_scada",         "label": "SCADA Systems",                                         "type": "rating", "max": 4 },
+          { "id": "skill_hmi",           "label": "HMI Development",                                       "type": "rating", "max": 4 },
+          { "id": "skill_plc",           "label": "PLC Programming",                                       "type": "rating", "max": 4 },
+          { "id": "skill_network",       "label": "Industrial Networking",                                 "type": "rating", "max": 4 },
+          { "id": "skill_itil",          "label": "ITIL / IT Service Management",                          "type": "rating", "max": 4 },
+          { "id": "skill_historian",     "label": "Historian / Data Logging",                              "type": "rating", "max": 4 },
+          { "id": "skill_dcs",           "label": "DCS (Distributed Control Systems)",                     "type": "rating", "max": 4 },
+          { "id": "skill_python",        "label": "Python Programming",                                    "type": "rating", "max": 4 },
+          { "id": "skill_sql",           "label": "SQL / Databases",                                       "type": "rating", "max": 4 },
+          { "id": "skill_cloud",         "label": "Cloud Platforms (AWS / Azure)",                         "type": "rating", "max": 4 },
+          { "id": "skill_cybersecurity", "label": "Industrial Cybersecurity",                              "type": "rating", "max": 4 },
+          { "id": "skill_protocols",     "label": "Industrial Protocols (Modbus / Profinet / EtherNet IP)","type": "rating", "max": 4 },
+          { "id": "skill_iot",           "label": "IoT / IIoT",                                            "type": "rating", "max": 4 },
+          { "id": "skill_reporting",     "label": "Reporting & Analytics",                                 "type": "rating", "max": 4 },
+          { "id": "skill_troubleshoot",  "label": "Troubleshooting / Root Cause Analysis",                 "type": "rating", "max": 4 }
+        ]
+      },
+      "soft_skills": {
+        "title": "Soft Skills & Behavioural",
+        "order": 4,
+        "questions": [
+          { "id": "soft_communication",   "label": "Communication Skills",     "type": "rating", "max": 4 },
+          { "id": "soft_teamwork",        "label": "Teamwork & Collaboration", "type": "rating", "max": 4 },
+          { "id": "soft_problem_solving", "label": "Problem Solving Ability",  "type": "rating", "max": 4 },
+          { "id": "soft_adaptability",    "label": "Adaptability",             "type": "rating", "max": 4 },
+          { "id": "soft_leadership",      "label": "Leadership",               "type": "rating", "max": 4 },
+          { "id": "soft_time_mgmt",       "label": "Time Management",          "type": "rating", "max": 4 }
+        ]
+      },
+      "declarations": {
+        "title": "Final Declarations",
+        "order": 5,
+        "questions": [
+          { "id": "willing_to_relocate", "label": "Willing to Relocate?",                  "type": "boolean",  "required": true },
+          { "id": "preferred_location",  "label": "Preferred Location",                    "type": "text",     "required": false },
+          { "id": "reference_name",      "label": "Reference Name (if any)",               "type": "text",     "required": false },
+          { "id": "reference_contact",   "label": "Reference Contact",                     "type": "text",     "required": false },
+          { "id": "declaration",         "label": "I confirm all information is accurate", "type": "checkbox", "required": true }
+        ]
+      }
+    }
+  }

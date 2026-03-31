@@ -1,0 +1,65 @@
+{
+    "version": "1.0",
+    "roles": [
+      {
+        "id": "scada_engineer",
+        "title": "SCADA Engineer",
+        "department": "HMI/SCADA",
+        "required_skills": ["skill_scada", "skill_hmi", "skill_opc", "skill_plc"],
+        "preferred_skills": ["skill_network", "skill_protocols", "skill_historian"],
+        "min_experience_years": 2,
+        "description": "Responsible for SCADA system design, configuration, and maintenance in industrial automation environments.",
+        "key_competencies": ["SCADA configuration", "HMI development", "OPC communication", "PLC integration", "industrial networking"]
+      },
+      {
+        "id": "operations_control_engineer",
+        "title": "M&C Operations Control Engineer",
+        "department": "M&C Operations Control",
+        "required_skills": ["skill_scada", "skill_network", "skill_troubleshoot"],
+        "preferred_skills": ["skill_itil", "skill_historian", "skill_dcs"],
+        "min_experience_years": 3,
+        "description": "Manages and monitors control systems ensuring operational continuity and performance.",
+        "key_competencies": ["Control systems", "ITIL processes", "incident management", "system monitoring", "escalation handling"]
+      },
+      {
+        "id": "enterprise_scada_specialist",
+        "title": "Enterprise SCADA Specialist",
+        "department": "Enterprise SCADA",
+        "required_skills": ["skill_scada", "skill_cloud", "skill_sql"],
+        "preferred_skills": ["skill_python", "skill_iot", "skill_reporting"],
+        "min_experience_years": 4,
+        "description": "Implements and supports enterprise-level SCADA solutions across multiple sites and clients.",
+        "key_competencies": ["Enterprise architecture", "cloud integration", "data analytics", "multi-site deployment", "client management"]
+      },
+      {
+        "id": "solution_support_engineer",
+        "title": "Solution Support Engineer",
+        "department": "Solution Support",
+        "required_skills": ["skill_troubleshoot", "skill_scada", "skill_network"],
+        "preferred_skills": ["skill_itil", "skill_cybersecurity", "skill_protocols"],
+        "min_experience_years": 2,
+        "description": "Provides Level 2/3 technical support for industrial automation and SCADA solutions.",
+        "key_competencies": ["Technical support", "root cause analysis", "customer communication", "remote troubleshooting", "documentation"]
+      },
+      {
+        "id": "resident_engineer",
+        "title": "Resident Engineer",
+        "department": "Resident Engineer",
+        "required_skills": ["skill_scada", "skill_hmi", "skill_troubleshoot"],
+        "preferred_skills": ["skill_plc", "skill_network", "skill_protocols"],
+        "min_experience_years": 3,
+        "description": "On-site engineer embedded at client location to manage maintain and improve automation systems.",
+        "key_competencies": ["On-site support", "client relationship", "system maintenance", "change management", "incident response"]
+      },
+      {
+        "id": "fresher_trainee",
+        "title": "Graduate Trainee Engineer",
+        "department": "Any",
+        "required_skills": [],
+        "preferred_skills": ["skill_python", "skill_sql", "skill_scada"],
+        "min_experience_years": 0,
+        "description": "Entry-level position for fresh graduates to learn industrial automation and SCADA systems.",
+        "key_competencies": ["Eagerness to learn", "academic foundation", "basic programming", "analytical thinking", "communication"]
+      }
+    ]
+  }
